@@ -1,0 +1,151 @@
+#masthead {
+    font-family: Georgia, sans-serif;
+    font-size: 40px;
+    text-align: center;
+    font-weight: 500;
+    color: #000000;
+    border-bottom: 1px solid #000000;
+    margin: 0 auto;
+    padding-top: 5px;
+    padding-bottom: 15px;
+    line-height: 0.9em;
+}
+
+#THE {
+    font-family: Georgia, sans-serif;
+    font-size: 30px;
+    text-align: center;
+    font-weight: 500;
+    color: #000000;
+    margin: 0 auto;
+    line-height: 0.9em;
+    font-style: italic;
+}
+
+.hed {
+    font-size: 2.3em;
+    font-weight: bold;
+    font-family: Georgia, serif;
+    text-align: center;
+    line-height: 1.1em;
+    max-width: 775px;
+}
+
+.excerpt {;
+    text-align: center;
+    font-family: helvetica, sans-serif;
+    font-size: 1.15em;
+    line-height: 1.1em;
+    max-width: 700px;
+    margin: 0 auto;
+    padding-bottom: 30px;
+}
+
+.byline {
+    font-weight: 500;
+    font-size: 1.15em;
+    font-family: Georgia, sans-serif;
+    text-align: left;
+    padding-top: 15px;
+    line-height: 0.2em;
+}
+
+.dateline {
+    font-weight: 700;
+    font-size: 1.1em;
+    font-family: Helvetica, sans-serif;
+    text-align: left;
+    color: #000000;
+    padding-bottom: 5px;
+}
+
+#update {
+    color: #565656;
+}
+
+#author {
+    font-weight: 700;
+    font-family: Georgia, serif;
+    color:#4d80c2;
+}
+
+.exclusive {
+    text-align: center;
+    font-size: 1.5em;
+    font-weight: 700;
+    font-style: italic;
+    font-family: Georgia, serif;
+    padding-top: 35px;
+    color: #4d80c2;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+    text-decoration-thickness: 2px;
+}
+p {
+    font-size: 1.25em;
+    font-family: Helvetica, Arial, sans-serif;
+    text-align: left;
+    line-height: 1.15em;
+}
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    font-family: Helvetica, Arial, sans-serif;
+    padding-bottom: 40px;
+}
+.text {
+    font-size: 1.25em;
+    font-family: Helvetica, Arial, sans-serif;
+    text-align: left;
+    line-height: 1.5em;
+}
+.img-container {
+    text-align: center;
+    max-width: 800px;
+}
+.featured {
+    margin: 0 auto;
+    max-width: 800px;
+    height: auto;
+    text-align: center;
+    display: block;
+}
+.caption {
+    font-size: .75em;
+    font-family: Helvetica, Arial, sans-serif;
+    text-align: left;
+    width: 100%;
+    margin: 0 auto;
+    padding-top: 8px;
+    padding-bottom: 20px;
+}
+.subhed {
+    font-size: 1.9em;
+    font-weight: 700;
+    font-family: Georgia, serif;
+    text-align: left;
+    padding-top: 15px;
+    padding-bottom: 0px;
+    color:#4d80c2
+}
+
+#map {
+    max-width: 400px;
+    float: right;
+    margin: 0 0 0px 40px;
+}
+
+.footer {
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: #111111;
+    max-width: 100%;
+}
+.footer-text {
+    font-size: 1em;
+    font-family: Helvetica, Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    color: #e5e5e5;
+}
